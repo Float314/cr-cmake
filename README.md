@@ -70,3 +70,4 @@ GNU Lesser General Public License for more details.
 You should have received a copy of the GNU Lesser General Public License
 along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
+<img src="https://www.gnu.org/graphics/lgplv3-147x51.png" alt="GNU LGPL">
